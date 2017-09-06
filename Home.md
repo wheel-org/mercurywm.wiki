@@ -36,6 +36,8 @@ To adjust a window's border, simply type: `window [side] [value]` where `[side]`
 
 **Window borders can only be moved if other bordering windows are lined up, otherwise the movement will fail.**
 
-Windows that have been split can be rejoined together provided they share a common edgenof the same length. To merge a window of index 1 with the current window, you would use:n`window merge 1`. To merge two other windows, you can provide two values. If I wanted to merge windows 0 and 1 from window 2, I could type `window merge 0 1` from window 2.
+Windows that have been split can be rejoined together provided they share a common edge of the same length. To merge a window of index 1 with the current window, you would use: `window merge 1`. To merge two other windows, you can provide two values. If I wanted to merge windows 0 and 1 from window 2, I could type `window merge 0 1` from window 2.
 
 # Workspaces
+
+At the bottom left of the environment, you should see a `0`. This indicates you are currently in workspace 0. Each workspace holds a layout of windows and exists independently from other workspaces. You can use `workspace add` to add a workspace, or `workspace [index]` to switch to a certain workspace. You can also use `ALT + LEFT` and `ALT + RIGHT` to switch workspaces.
