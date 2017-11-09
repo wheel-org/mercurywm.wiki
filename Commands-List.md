@@ -35,3 +35,7 @@
 ## MercuryWM Module Manager (mmm)
 - About mmm: `mmm`
 - Install module: `mmm [module name]`
+
+## Other
+- Reset all data: `reset`
+- yum spaghetti sauce: `yum`
