@@ -31,6 +31,13 @@
 - Show list of set environmental variables: `env`
 - Show value of env. variable: `env [variable name]`
 - Set value of env. variable: `env [variable name] [value]`
+- Special env. variables:
+  - Background color / image: `env background`
+  - Username: `env username` (appears bottom right)
+  - Prompt: `env prompt`
+    - `%w` replaced with current directory
+    - `%u` replaced with username
+  - Title of tab: `env title`
 
 ## MercuryWM Module Manager (mmm)
 - About mmm: `mmm`
