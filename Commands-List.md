@@ -1,8 +1,8 @@
 ## Windows
 - Split horizontally: `window hs`
-  - Split window into two windows side by side (left / right)
-- Split vertically: `window vs`
   - Split window into two windows on top of each other (top / bottom)
+- Split vertically: `window vs`
+  - Split window into two windows side by side (left / right)
 - Adjust size & position: `window {left / right / top / bottom} [shift value]
 - Merge two adjacent windows: `window merge [first window id] [second window id]
   - Merge with current window: `window merge [other window id]`
